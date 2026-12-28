@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="390" viewBox="0 0 1080 390" role="img"><title>Five example EQ gains and the three states used when syncing a preset</title>
+<desc>The five-band editor separates a local draft from the settings playing now and the copy read back from the headset base.</desc>
+<defs><linearGradient id="base" x2="1" y2="0.45"><stop stop-color="#0a1628"/><stop offset=".56" stop-color="#141836"/><stop offset="1" stop-color="#1b1133"/></linearGradient><linearGradient id="across"><stop stop-color="#5bf4d4"/><stop offset=".45" stop-color="#60bdf6"/><stop offset="1" stop-color="#ca98ff"/></linearGradient><linearGradient id="fog" x2="0" y2="1"><stop stop-color="#65f7dc" stop-opacity=".4"/><stop offset="1" stop-color="#66cdfd" stop-opacity=".02"/></linearGradient><radialGradient id="aura"><stop stop-color="#2971f3" stop-opacity=".37"/><stop offset="1" stop-color="#3d23e4" stop-opacity="0"/></radialGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.05" fill="#91a3ee" opacity=".24"/></pattern></defs>
+<rect x="0" y="0" width="1080" height="390" rx="20" fill="url(#base)" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="0" y="0" width="1080" height="390" rx="20" fill="url(#dots)" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="38" y="28" width="1004" height="230" rx="16" fill="#0b1429" stroke="#334367" stroke-width="1.7" opacity="1"/>
+<path d="M118 60H1000" stroke="#334367" stroke-width="1" fill="none" opacity="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 99H1000" stroke="#334367" stroke-width="1" fill="none" opacity="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 138H1000" stroke="#647d96" stroke-width="2" fill="none" opacity="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 177H1000" stroke="#334367" stroke-width="1" fill="none" opacity="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 216H1000" stroke="#334367" stroke-width="1" fill="none" opacity="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="91" y="69" font-size="27" font-family="Arial, Helvetica, sans-serif" font-weight="600" fill="#a2b4cc" text-anchor="middle">+</text>
+<text x="91" y="145" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="600" fill="#a2b4cc" text-anchor="middle">0</text>
+<text x="91" y="223" font-size="27" font-family="Arial, Helvetica, sans-serif" font-weight="600" fill="#a2b4cc" text-anchor="middle">−</text>
+<path d="M176 58V219" stroke="#334367" stroke-width="1.2" fill="none" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M366 58V219" stroke="#334367" stroke-width="1.2" fill="none" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M556 58V219" stroke="#334367" stroke-width="1.2" fill="none" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M746 58V219" stroke="#334367" stroke-width="1.2" fill="none" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M936 58V219" stroke="#334367" stroke-width="1.2" fill="none" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 111C139 111 152 101 176 101S293 176 366 176S492 131 556 131S695 73 746 73S873 150 936 150H1000V226H118Z" stroke="none" stroke-width="0" fill="url(#fog)" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 111C139 111 152 101 176 101S293 176 366 176S492 131 556 131S695 73 746 73S873 150 936 150H1000" stroke="url(#across)" stroke-width="5" fill="none" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="176" cy="101" r="15" fill="#5bf4d4" stroke="none" stroke-width="1" opacity="0.16"/>
+<circle cx="176" cy="101" r="8" fill="#101629" stroke="#5bf4d4" stroke-width="4" opacity="1"/>
+<text x="176" y="245" font-size="20" font-family="Arial, Helvetica, sans-serif" font-weight="500" fill="#a2b4cc" text-anchor="middle">B1</text>
+<circle cx="366" cy="176" r="15" fill="#69dedf" stroke="none" stroke-width="1" opacity="0.16"/>
+<circle cx="366" cy="176" r="8" fill="#101629" stroke="#69dedf" stroke-width="4" opacity="1"/>
+<text x="366" y="245" font-size="20" font-family="Arial, Helvetica, sans-serif" font-weight="500" fill="#a2b4cc" text-anchor="middle">B2</text>
+<circle cx="556" cy="131" r="15" fill="#79bfff" stroke="none" stroke-width="1" opacity="0.16"/>
+<circle cx="556" cy="131" r="8" fill="#101629" stroke="#79bfff" stroke-width="4" opacity="1"/>
+<text x="556" y="245" font-size="20" font-family="Arial, Helvetica, sans-serif" font-weight="500" fill="#a2b4cc" text-anchor="middle">B3</text>
+<circle cx="746" cy="73" r="15" fill="#99aeff" stroke="none" stroke-width="1" opacity="0.16"/>
+<circle cx="746" cy="73" r="8" fill="#101629" stroke="#99aeff" stroke-width="4" opacity="1"/>
+<text x="746" y="245" font-size="20" font-family="Arial, Helvetica, sans-serif" font-weight="500" fill="#a2b4cc" text-anchor="middle">B4</text>
+<circle cx="936" cy="150" r="15" fill="#be99ff" stroke="none" stroke-width="1" opacity="0.16"/>
+<circle cx="936" cy="150" r="8" fill="#101629" stroke="#be99ff" stroke-width="4" opacity="1"/>
+<text x="936" y="245" font-size="20" font-family="Arial, Helvetica, sans-serif" font-weight="500" fill="#a2b4cc" text-anchor="middle">B5</text>
+<rect x="48" y="286" width="287" height="76" rx="15" fill="#162139" stroke="#334367" stroke-width="1.5" opacity="1"/>
+<text x="191" y="319" font-size="29" font-family="Arial, Helvetica, sans-serif" font-weight="600" fill="#5bf4d4" text-anchor="middle">Draft</text>
+<text x="191" y="347" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="400" fill="#f4f7fb" text-anchor="middle">In the editor</text>
+<path d="M350 325h30m-10 -10l10 10l-10 10" stroke="#a2b4cc" stroke-width="3" fill="none" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="395" y="286" width="287" height="76" rx="15" fill="#162139" stroke="#334367" stroke-width="1.5" opacity="1"/>
+<text x="538" y="319" font-size="29" font-family="Arial, Helvetica, sans-serif" font-weight="600" fill="#79bfff" text-anchor="middle">Active</text>
+<text x="538" y="347" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="400" fill="#f4f7fb" text-anchor="middle">Playing now</text>
+<path d="M697 325h30m-10 -10l10 10l-10 10" stroke="#a2b4cc" stroke-width="3" fill="none" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="742" y="286" width="287" height="76" rx="15" fill="#162139" stroke="#334367" stroke-width="1.5" opacity="1"/>
+<text x="885" y="319" font-size="29" font-family="Arial, Helvetica, sans-serif" font-weight="600" fill="#be99ff" text-anchor="middle">Saved</text>
+<text x="885" y="347" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="400" fill="#f4f7fb" text-anchor="middle">Read from storage</text>
+</svg>

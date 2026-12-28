@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="360" viewBox="0 0 1080 360" role="img"><title>A single hub checks the state of three distinct conversations</title>
+<desc>Three sessions connect to the same hub. One accepts a live correction, one is waiting for an answer, and one has saved output to read.</desc>
+<defs><linearGradient id="base" x2="1" y2="0.45"><stop stop-color="#0a1628"/><stop offset=".56" stop-color="#141836"/><stop offset="1" stop-color="#1b1133"/></linearGradient><linearGradient id="across"><stop stop-color="#5bf4d4"/><stop offset=".45" stop-color="#60bdf6"/><stop offset="1" stop-color="#ca98ff"/></linearGradient><linearGradient id="fog" x2="0" y2="1"><stop stop-color="#65f7dc" stop-opacity=".4"/><stop offset="1" stop-color="#66cdfd" stop-opacity=".02"/></linearGradient><radialGradient id="aura"><stop stop-color="#2971f3" stop-opacity=".37"/><stop offset="1" stop-color="#3d23e4" stop-opacity="0"/></radialGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.05" fill="#91a3ee" opacity=".24"/></pattern></defs>
+<rect x="0" y="0" width="1080" height="360" rx="20" fill="url(#base)" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="0" y="0" width="1080" height="360" rx="20" fill="url(#dots)" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="46" y="87" width="310" height="186" rx="19" fill="#0c192e" stroke="#3b648b" stroke-width="2" opacity="1"/>
+<circle cx="73" cy="113" r="5" fill="#5bf4d4" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="90" cy="113" r="5" fill="#79bfff" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="107" cy="113" r="5" fill="#be99ff" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M47 136H355" stroke="#334367" stroke-width="2" fill="none" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M83 173L100 188L83 203M115 204H132" stroke="#5bf4d4" stroke-width="5" fill="none" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="199" font-size="39" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#f4f7fb" text-anchor="start">Bridge</text>
+<text x="83" y="241" font-size="25" font-family="Arial, Helvetica, sans-serif" font-weight="400" fill="#a2b4cc" text-anchor="start">Select a session</text>
+<path d="M356 180H385Q408 180 408 157V91Q408 68 431 68H474" stroke="#5bf4d4" stroke-width="3" fill="none" opacity="0.86" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="470" cy="68" r="5" fill="#5bf4d4" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="488" y="25" width="546" height="86" rx="13" fill="#111d35" stroke="#334367" stroke-width="1.6" opacity="1"/>
+<rect x="504" y="45" width="7" height="46" rx="3.5" fill="#5bf4d4" stroke="none" stroke-width="1" opacity="1"/>
+<text x="540" y="64" font-size="30" font-family="Arial, Helvetica, sans-serif" font-weight="600" fill="#5bf4d4" text-anchor="start">Running</text>
+<text x="540" y="93" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="400" fill="#f4f7fb" text-anchor="start">Steer the current turn</text>
+<rect x="956" y="63" width="5" height="10" rx="2.5" fill="#5bf4d4" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="965" y="56" width="5" height="24" rx="2.5" fill="#5bf4d4" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="974" y="50.5" width="5" height="35" rx="2.5" fill="#5bf4d4" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="983" y="59" width="5" height="18" rx="2.5" fill="#5bf4d4" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="992" y="63.5" width="5" height="9" rx="2.5" fill="#5bf4d4" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M356 180H385Q408 180 408 180V180Q408 180 431 180H474" stroke="#ffb257" stroke-width="3" fill="none" opacity="0.86" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="470" cy="180" r="5" fill="#ffb257" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="488" y="137" width="546" height="86" rx="13" fill="#111d35" stroke="#334367" stroke-width="1.6" opacity="1"/>
+<rect x="504" y="157" width="7" height="46" rx="3.5" fill="#ffb257" stroke="none" stroke-width="1" opacity="1"/>
+<text x="540" y="176" font-size="30" font-family="Arial, Helvetica, sans-serif" font-weight="600" fill="#ffb257" text-anchor="start">Waiting</text>
+<text x="540" y="205" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="400" fill="#f4f7fb" text-anchor="start">Review the open question</text>
+<rect x="962" y="166" width="7" height="28" rx="3" fill="#ffb257" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="977" y="166" width="7" height="28" rx="3" fill="#ffb257" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M356 180H385Q408 180 408 203V269Q408 292 431 292H474" stroke="#be99ff" stroke-width="3" fill="none" opacity="0.86" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="470" cy="292" r="5" fill="#be99ff" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="488" y="249" width="546" height="86" rx="13" fill="#111d35" stroke="#334367" stroke-width="1.6" opacity="1"/>
+<rect x="504" y="269" width="7" height="46" rx="3.5" fill="#be99ff" stroke="none" stroke-width="1" opacity="1"/>
+<text x="540" y="288" font-size="30" font-family="Arial, Helvetica, sans-serif" font-weight="600" fill="#be99ff" text-anchor="start">Saved</text>
+<text x="540" y="317" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="400" fill="#f4f7fb" text-anchor="start">Read previous output</text>
+<rect x="957" y="276" width="32" height="32" rx="5" fill="none" stroke="#be99ff" stroke-width="2.5" opacity="1"/>
+<path d="M964 285h17" stroke="#be99ff" stroke-width="2" fill="none" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M964 292h17" stroke="#be99ff" stroke-width="2" fill="none" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M964 299h9" stroke="#be99ff" stroke-width="2" fill="none" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
